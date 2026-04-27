@@ -1,0 +1,501 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Alumni Learners",
+    "Alumni Instructors",
+    "Alumni Course Batches",
+    "Alumni Assessments",
+    "Alumni Fee Ledgers"
+  ],
+  "departments": [
+    "Academic Admin",
+    "Teacher",
+    "Student Coordinator",
+    "Account Clerk"
+  ],
+  "records": [
+    {
+      "title": "Alumni Semester Enrollment File",
+      "description": "Learner Code: AL-2026-0001 | Name: Aarav Sharma | Category: Alumni Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Alumni Scholarship Review List",
+      "description": "Learner Code: AL-2026-0002 | Name: Diya Patel | Category: Alumni Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Alumni Certificate Issue Queue",
+      "description": "Learner Code: AL-2026-0003 | Name: Rohan Mehta | Category: Alumni Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Alumni Class 10 Science Batch",
+      "description": "Learner Code: AL-2026-0004 | Name: Ananya Rao | Category: Alumni Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Alumni Semester Enrollment File",
+      "description": "Learner Code: AL-2026-0005 | Name: Kabir Singh | Category: Alumni Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Alumni Scholarship Review List",
+      "description": "Learner Code: AL-2026-0006 | Name: Isha Nair | Category: Alumni Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Alumni Certificate Issue Queue",
+      "description": "Learner Code: AL-2026-0007 | Name: Arjun Verma | Category: Alumni Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Alumni Class 10 Science Batch",
+      "description": "Learner Code: AL-2026-0008 | Name: Meera Iyer | Category: Alumni Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Alumni Semester Enrollment File",
+      "description": "Learner Code: AL-2026-0009 | Name: Vivaan Joshi | Category: Alumni Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Alumni Scholarship Review List",
+      "description": "Learner Code: AL-2026-0010 | Name: Sara Khan | Category: Alumni Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Enroll Learner",
+      "amount": 100,
+      "note": "Enroll Learner for alumni management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Record Attendance",
+      "amount": 200,
+      "note": "Record Attendance for alumni management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Publish Academic Report",
+      "amount": 300,
+      "note": "Publish Academic Report for alumni management with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "AlumniLearner",
+      "plural": "Alumni Learners",
+      "route": "/alumni-learners",
+      "seed": [
+        {
+          "learnerCode": "AL-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Alumni Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "rollNo": "AL-2026-0001",
+          "className": "Class 8-A",
+          "guardianName": "Aarav Sharma",
+          "title": "Alumni Semester Enrollment File"
+        },
+        {
+          "learnerCode": "AL-2026-0002",
+          "name": "Diya Patel",
+          "category": "Alumni Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "rollNo": "AL-2026-0002",
+          "className": "Class 9-B",
+          "guardianName": "Diya Patel",
+          "title": "Alumni Scholarship Review List"
+        },
+        {
+          "learnerCode": "AL-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Alumni Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "rollNo": "AL-2026-0003",
+          "className": "Batch 2026",
+          "guardianName": "Rohan Mehta",
+          "title": "Alumni Certificate Issue Queue"
+        },
+        {
+          "learnerCode": "AL-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Alumni Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "rollNo": "AL-2026-0004",
+          "className": "Grade 10-C",
+          "guardianName": "Ananya Rao",
+          "title": "Alumni Class 10 Science Batch"
+        },
+        {
+          "learnerCode": "AL-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Alumni Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "rollNo": "AL-2026-0005",
+          "className": "Class 8-A",
+          "guardianName": "Kabir Singh",
+          "title": "Alumni Semester Enrollment File"
+        },
+        {
+          "learnerCode": "AL-2026-0006",
+          "name": "Isha Nair",
+          "category": "Alumni Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "rollNo": "AL-2026-0006",
+          "className": "Class 9-B",
+          "guardianName": "Isha Nair",
+          "title": "Alumni Scholarship Review List"
+        },
+        {
+          "learnerCode": "AL-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Alumni Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "rollNo": "AL-2026-0007",
+          "className": "Batch 2026",
+          "guardianName": "Arjun Verma",
+          "title": "Alumni Certificate Issue Queue"
+        },
+        {
+          "learnerCode": "AL-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Alumni Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "rollNo": "AL-2026-0008",
+          "className": "Grade 10-C",
+          "guardianName": "Meera Iyer",
+          "title": "Alumni Class 10 Science Batch"
+        },
+        {
+          "learnerCode": "AL-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Alumni Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "rollNo": "AL-2026-0009",
+          "className": "Class 8-A",
+          "guardianName": "Vivaan Joshi",
+          "title": "Alumni Semester Enrollment File"
+        },
+        {
+          "learnerCode": "AL-2026-0010",
+          "name": "Sara Khan",
+          "category": "Alumni Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "rollNo": "AL-2026-0010",
+          "className": "Class 9-B",
+          "guardianName": "Sara Khan",
+          "title": "Alumni Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AlumniInstructor",
+      "plural": "Alumni Instructors",
+      "route": "/alumni-instructors",
+      "seed": [
+        {
+          "instructorCode": "AI-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Alumni Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "employeeNo": "AI-2026-0001",
+          "subject": "Northstar Operations Alumni Instructor",
+          "department": "Alumni Operations",
+          "title": "Alumni Semester Enrollment File"
+        },
+        {
+          "instructorCode": "AI-2026-0002",
+          "name": "Diya Patel",
+          "category": "Alumni Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "employeeNo": "AI-2026-0002",
+          "subject": "Greenfield Services Alumni Instructor",
+          "department": "Alumni Service",
+          "title": "Alumni Scholarship Review List"
+        },
+        {
+          "instructorCode": "AI-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Alumni Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "employeeNo": "AI-2026-0003",
+          "subject": "BluePeak Solutions Alumni Instructor",
+          "department": "Alumni Review",
+          "title": "Alumni Certificate Issue Queue"
+        },
+        {
+          "instructorCode": "AI-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Alumni Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "employeeNo": "AI-2026-0004",
+          "subject": "MetroCare Group Alumni Instructor",
+          "department": "Alumni Support",
+          "title": "Alumni Class 10 Science Batch"
+        },
+        {
+          "instructorCode": "AI-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Alumni Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "employeeNo": "AI-2026-0005",
+          "subject": "Sunrise Associates Alumni Instructor",
+          "department": "Alumni Operations",
+          "title": "Alumni Semester Enrollment File"
+        },
+        {
+          "instructorCode": "AI-2026-0006",
+          "name": "Isha Nair",
+          "category": "Alumni Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "employeeNo": "AI-2026-0006",
+          "subject": "Vertex Admin Office Alumni Instructor",
+          "department": "Alumni Service",
+          "title": "Alumni Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AlumniCourseBatch",
+      "plural": "Alumni Course Batches",
+      "route": "/alumni-course-batches",
+      "seed": [
+        {
+          "courseBatchCode": "ACB-2026-0001",
+          "name": "Class 8-A",
+          "category": "Alumni Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "batchCode": "ACB-2026-0001",
+          "courseName": "Aarav Sharma",
+          "schedule": "Northstar Operations Alumni Course Batche 1",
+          "title": "Alumni Semester Enrollment File"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0002",
+          "name": "Class 9-B",
+          "category": "Alumni Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "batchCode": "ACB-2026-0002",
+          "courseName": "Diya Patel",
+          "schedule": "Greenfield Services Alumni Course Batche 2",
+          "title": "Alumni Scholarship Review List"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0003",
+          "name": "Batch 2026",
+          "category": "Alumni Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "batchCode": "ACB-2026-0003",
+          "courseName": "Rohan Mehta",
+          "schedule": "BluePeak Solutions Alumni Course Batche 3",
+          "title": "Alumni Certificate Issue Queue"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0004",
+          "name": "Grade 10-C",
+          "category": "Alumni Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "batchCode": "ACB-2026-0004",
+          "courseName": "Ananya Rao",
+          "schedule": "MetroCare Group Alumni Course Batche 4",
+          "title": "Alumni Class 10 Science Batch"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0005",
+          "name": "Class 8-A",
+          "category": "Alumni Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "batchCode": "ACB-2026-0005",
+          "courseName": "Kabir Singh",
+          "schedule": "Sunrise Associates Alumni Course Batche 5",
+          "title": "Alumni Semester Enrollment File"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0006",
+          "name": "Class 9-B",
+          "category": "Alumni Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "batchCode": "ACB-2026-0006",
+          "courseName": "Isha Nair",
+          "schedule": "Vertex Admin Office Alumni Course Batche 6",
+          "title": "Alumni Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AlumniAssessment",
+      "plural": "Alumni Assessments",
+      "route": "/alumni-assessments",
+      "seed": [
+        {
+          "assessmentCode": "AA-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Alumni Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "assessmentNo": "AA-2026-0001",
+          "assessmentType": "Alumni Operations",
+          "marks": "Northstar Operations Alumni Assessment 1",
+          "title": "Alumni Semester Enrollment File"
+        },
+        {
+          "assessmentCode": "AA-2026-0002",
+          "name": "Diya Patel",
+          "category": "Alumni Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "assessmentNo": "AA-2026-0002",
+          "assessmentType": "Alumni Service",
+          "marks": "Greenfield Services Alumni Assessment 2",
+          "title": "Alumni Scholarship Review List"
+        },
+        {
+          "assessmentCode": "AA-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Alumni Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "assessmentNo": "AA-2026-0003",
+          "assessmentType": "Alumni Review",
+          "marks": "BluePeak Solutions Alumni Assessment 3",
+          "title": "Alumni Certificate Issue Queue"
+        },
+        {
+          "assessmentCode": "AA-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Alumni Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "assessmentNo": "AA-2026-0004",
+          "assessmentType": "Alumni Support",
+          "marks": "MetroCare Group Alumni Assessment 4",
+          "title": "Alumni Class 10 Science Batch"
+        },
+        {
+          "assessmentCode": "AA-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Alumni Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "assessmentNo": "AA-2026-0005",
+          "assessmentType": "Alumni Operations",
+          "marks": "Sunrise Associates Alumni Assessment 5",
+          "title": "Alumni Semester Enrollment File"
+        },
+        {
+          "assessmentCode": "AA-2026-0006",
+          "name": "Isha Nair",
+          "category": "Alumni Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "assessmentNo": "AA-2026-0006",
+          "assessmentType": "Alumni Service",
+          "marks": "Vertex Admin Office Alumni Assessment 6",
+          "title": "Alumni Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AlumniFeeLedger",
+      "plural": "Alumni Fee Ledgers",
+      "route": "/alumni-fee-ledgers",
+      "seed": [
+        {
+          "feeLedgerCode": "AFL-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Alumni Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "receiptNo": "AFL-2026-0001",
+          "amount": 1250,
+          "paymentStatus": "Active",
+          "title": "Alumni Semester Enrollment File"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0002",
+          "name": "Diya Patel",
+          "category": "Alumni Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "receiptNo": "AFL-2026-0002",
+          "amount": 2500,
+          "paymentStatus": "Pending Review",
+          "title": "Alumni Scholarship Review List"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Alumni Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "receiptNo": "AFL-2026-0003",
+          "amount": 3750,
+          "paymentStatus": "Approved",
+          "title": "Alumni Certificate Issue Queue"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Alumni Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "receiptNo": "AFL-2026-0004",
+          "amount": 5000,
+          "paymentStatus": "In Progress",
+          "title": "Alumni Class 10 Science Batch"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Alumni Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "receiptNo": "AFL-2026-0005",
+          "amount": 6250,
+          "paymentStatus": "Closed",
+          "title": "Alumni Semester Enrollment File"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0006",
+          "name": "Isha Nair",
+          "category": "Alumni Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "receiptNo": "AFL-2026-0006",
+          "amount": 7500,
+          "paymentStatus": "Escalated",
+          "title": "Alumni Scholarship Review List"
+        }
+      ]
+    }
+  ]
+}
